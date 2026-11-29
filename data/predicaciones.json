@@ -4,15 +4,15 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-11-29T07:46:20.408Z",
+  "updatedAt": "2026-11-29T16:31:49.043Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-11-29T07:46:20.408Z",
-    "lastSuccessfulCheck": "2026-11-29T07:46:20.408Z",
-    "lastAttemptAt": "2026-11-29T07:46:20.408Z",
+    "checkedAt": "2026-11-29T16:31:49.043Z",
+    "lastSuccessfulCheck": "2026-11-29T16:31:49.043Z",
+    "lastAttemptAt": "2026-11-29T16:31:49.043Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "7Bv1kHPgnVM",
     "lastEndedAt": "2026-11-29T07:46:20.408Z",
@@ -26,8 +26,8 @@
     "id": "7Bv1kHPgnVM",
     "title": "Servicio Principal | Sábado 28 de Noviembre del 2026",
     "url": "https://www.youtube.com/watch?v=7Bv1kHPgnVM",
-    "thumbnail": "https://i.ytimg.com/vi/7Bv1kHPgnVM/maxresdefault.jpg?v=6b0b678a",
-    "duration": "1:35:56",
+    "thumbnail": "https://i.ytimg.com/vi/7Bv1kHPgnVM/maxresdefault.jpg",
+    "duration": "1:35:53",
     "publishedText": null,
     "source": "youtube-data-api-uploads",
     "isUpcoming": false,
@@ -57,15 +57,16 @@
     "isLiveBroadcast": true,
     "isLiveNow": false,
     "status": "archived",
-    "verificationSource": "youtube-data-api-videos-list"
+    "verificationSource": "youtube-data-api-videos-list",
+    "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
   },
   "items": [
     {
       "id": "7Bv1kHPgnVM",
       "title": "Servicio Principal | Sábado 28 de Noviembre del 2026",
       "url": "https://www.youtube.com/watch?v=7Bv1kHPgnVM",
-      "thumbnail": "https://i.ytimg.com/vi/7Bv1kHPgnVM/maxresdefault.jpg?v=6b0b678a",
-      "duration": "1:35:56",
+      "thumbnail": "https://i.ytimg.com/vi/7Bv1kHPgnVM/maxresdefault.jpg",
+      "duration": "1:35:53",
       "publishedText": null,
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
@@ -95,7 +96,8 @@
       "isLiveBroadcast": true,
       "isLiveNow": false,
       "status": "archived",
-      "verificationSource": "youtube-data-api-videos-list"
+      "verificationSource": "youtube-data-api-videos-list",
+      "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
     },
     {
       "id": "ZUe-GG3FEHI",
