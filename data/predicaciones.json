@@ -4,15 +4,15 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-04T09:59:35.159Z",
+  "updatedAt": "2026-12-04T18:49:24.014Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-04T09:59:35.159Z",
-    "lastSuccessfulCheck": "2026-12-04T09:59:35.159Z",
-    "lastAttemptAt": "2026-12-04T09:59:35.159Z",
+    "checkedAt": "2026-12-04T18:49:24.014Z",
+    "lastSuccessfulCheck": "2026-12-04T18:49:24.014Z",
+    "lastAttemptAt": "2026-12-04T18:49:24.014Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "7Bv1kHPgnVM",
     "lastEndedAt": "2026-11-29T07:46:20.408Z",
@@ -24,7 +24,7 @@
   "upcomingLive": null,
   "featuredLiveToday": {
     "id": "MQE2TXqcl0A",
-    "title": "Serie: Mis Finanzas En Las Manos De Dios | Parte 3",
+    "title": "¿A Dónde Debe Ir Mi dinero? | Prédicas Cristianas",
     "url": "https://www.youtube.com/watch?v=MQE2TXqcl0A",
     "thumbnail": "https://i.ytimg.com/vi/MQE2TXqcl0A/maxresdefault.jpg",
     "duration": "1:05:42",
@@ -63,7 +63,7 @@
   "items": [
     {
       "id": "MQE2TXqcl0A",
-      "title": "Serie: Mis Finanzas En Las Manos De Dios | Parte 3",
+      "title": "¿A Dónde Debe Ir Mi dinero? | Prédicas Cristianas",
       "url": "https://www.youtube.com/watch?v=MQE2TXqcl0A",
       "thumbnail": "https://i.ytimg.com/vi/MQE2TXqcl0A/maxresdefault.jpg",
       "duration": "1:05:42",
