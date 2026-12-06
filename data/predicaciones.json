@@ -4,34 +4,32 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-05T18:14:48.455Z",
+  "updatedAt": "2026-12-06T00:07:50.369Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
-    "isLiveNow": false,
-    "activeLiveId": null,
+    "isLiveNow": true,
+    "activeLiveId": "ZZqpqoChBkw",
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-05T18:14:48.455Z",
-    "lastSuccessfulCheck": "2026-12-05T18:14:48.455Z",
-    "lastAttemptAt": "2026-12-05T18:14:48.455Z",
+    "checkedAt": "2026-12-06T00:07:50.369Z",
+    "lastSuccessfulCheck": "2026-12-06T00:07:50.369Z",
+    "lastAttemptAt": "2026-12-06T00:07:50.369Z",
     "verificationStatus": "ok",
-    "lastEndedLiveId": "7Bv1kHPgnVM",
-    "lastEndedAt": "2026-11-29T07:46:20.408Z",
+    "lastEndedLiveId": null,
+    "lastEndedAt": null,
     "lastError": null,
-    "state": "NO_LIVE",
-    "featuredLiveTodayId": "RiJ4r4F2CYw"
+    "state": "LIVE",
+    "featuredLiveTodayId": "ZZqpqoChBkw"
   },
-  "activeLive": null,
-  "upcomingLive": null,
-  "featuredLiveToday": {
-    "id": "RiJ4r4F2CYw",
-    "title": "Viernes 04 de Diciembre del 2026.",
-    "url": "https://www.youtube.com/watch?v=RiJ4r4F2CYw",
-    "thumbnail": "https://i.ytimg.com/vi/RiJ4r4F2CYw/maxresdefault.jpg?v=6b1357f6",
-    "duration": "45:10",
+  "activeLive": {
+    "id": "ZZqpqoChBkw",
+    "title": "Servicio Principal | Sábado 05 de Diciembre del 2026.",
+    "url": "https://www.youtube.com/watch?v=ZZqpqoChBkw",
+    "thumbnail": "https://i.ytimg.com/vi/ZZqpqoChBkw/maxresdefault.jpg?v=6b14a5e9",
+    "duration": null,
     "publishedText": null,
     "source": "youtube-data-api-uploads",
     "isUpcoming": false,
-    "scheduledStartTime": "2026-12-05T00:17:54Z",
+    "scheduledStartTime": "2026-12-06T00:30:00Z",
     "originalIndex": 0,
     "sources": [
       "youtube-streams-page",
@@ -39,26 +37,60 @@
       "youtube-data-api-uploads"
     ],
     "listedOnStreamsPage": true,
-    "publishedAt": "2026-12-05T00:17:37Z",
+    "publishedAt": "2026-12-06T00:03:12Z",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
-    "liveBroadcastContent": "none",
+    "liveBroadcastContent": "live",
     "liveStreamingDetails": {
-      "actualStartTime": "2026-12-05T00:17:37Z",
-      "actualEndTime": "2026-12-05T01:02:48Z",
-      "scheduledStartTime": "2026-12-05T00:17:54Z"
+      "actualStartTime": "2026-12-06T00:03:12Z",
+      "scheduledStartTime": "2026-12-06T00:30:00Z",
+      "activeLiveChatId": "Cg0KC1pacXBxb0NoQmt3KicKGFVDWDBrRUdUVkp0bGtySXhYazl0U0Y2QRILWlpxcHFvQ2hCa3c"
     },
-    "actualStartTime": "2026-12-05T00:17:37Z",
-    "actualEndTime": "2026-12-05T01:02:48Z",
-    "startedAt": "2026-12-05T00:17:37Z",
-    "endedAt": "2026-12-05T01:02:48Z",
+    "actualStartTime": "2026-12-06T00:03:12Z",
+    "actualEndTime": null,
     "type": "live",
-    "typeLabel": "Directo",
     "typePriority": 1,
+    "typeLabel": "🔴 EN VIVO AHORA",
     "isLiveBroadcast": true,
-    "isLiveNow": false,
-    "status": "archived",
+    "isLiveNow": true,
+    "status": "live",
     "verificationSource": "youtube-data-api-videos-list",
-    "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
+    "description": "Estamos transmitiendo nuestro servicio en este momento."
+  },
+  "featuredLiveToday": {
+    "id": "ZZqpqoChBkw",
+    "title": "Servicio Principal | Sábado 05 de Diciembre del 2026.",
+    "url": "https://www.youtube.com/watch?v=ZZqpqoChBkw",
+    "thumbnail": "https://i.ytimg.com/vi/ZZqpqoChBkw/maxresdefault.jpg?v=6b14a5e9",
+    "duration": null,
+    "publishedText": null,
+    "source": "youtube-data-api-uploads",
+    "isUpcoming": false,
+    "scheduledStartTime": "2026-12-06T00:30:00Z",
+    "originalIndex": 0,
+    "sources": [
+      "youtube-streams-page",
+      "youtube-uploads-rss",
+      "youtube-data-api-uploads"
+    ],
+    "listedOnStreamsPage": true,
+    "publishedAt": "2026-12-06T00:03:12Z",
+    "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
+    "liveBroadcastContent": "live",
+    "liveStreamingDetails": {
+      "actualStartTime": "2026-12-06T00:03:12Z",
+      "scheduledStartTime": "2026-12-06T00:30:00Z",
+      "activeLiveChatId": "Cg0KC1pacXBxb0NoQmt3KicKGFVDWDBrRUdUVkp0bGtySXhYazl0U0Y2QRILWlpxcHFvQ2hCa3c"
+    },
+    "actualStartTime": "2026-12-06T00:03:12Z",
+    "actualEndTime": null,
+    "type": "live",
+    "typePriority": 1,
+    "typeLabel": "🔴 EN VIVO AHORA",
+    "isLiveBroadcast": true,
+    "isLiveNow": true,
+    "status": "live",
+    "verificationSource": "youtube-data-api-videos-list",
+    "description": "Estamos transmitiendo nuestro servicio en este momento."
   },
   "items": [
     {
@@ -147,7 +179,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-03T00:00:00Z",
-      "originalIndex": 0,
+      "originalIndex": 1,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -185,7 +217,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-02T00:21:55Z",
-      "originalIndex": 1,
+      "originalIndex": 2,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -223,7 +255,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-29T00:00:00Z",
-      "originalIndex": 2,
+      "originalIndex": 3,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -261,7 +293,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-28T00:26:24Z",
-      "originalIndex": 3,
+      "originalIndex": 4,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -337,7 +369,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-26T00:00:00Z",
-      "originalIndex": 4,
+      "originalIndex": 5,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -375,7 +407,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-25T00:32:33Z",
-      "originalIndex": 5,
+      "originalIndex": 6,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -451,7 +483,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-24T00:00:37Z",
-      "originalIndex": 7,
+      "originalIndex": 8,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -489,7 +521,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-22T00:00:00Z",
-      "originalIndex": 8,
+      "originalIndex": 9,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -527,7 +559,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-21T00:15:09Z",
-      "originalIndex": 9,
+      "originalIndex": 10,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -565,7 +597,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-18T23:50:52Z",
-      "originalIndex": 10,
+      "originalIndex": 11,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -603,7 +635,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-18T00:11:21Z",
-      "originalIndex": 11,
+      "originalIndex": 12,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
