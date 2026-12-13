@@ -4,15 +4,15 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-13T06:55:49.015Z",
+  "updatedAt": "2026-12-13T22:28:52.343Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-13T06:55:49.015Z",
-    "lastSuccessfulCheck": "2026-12-13T06:55:49.015Z",
-    "lastAttemptAt": "2026-12-13T06:55:49.015Z",
+    "checkedAt": "2026-12-13T22:28:52.343Z",
+    "lastSuccessfulCheck": "2026-12-13T22:28:52.343Z",
+    "lastAttemptAt": "2026-12-13T22:28:52.343Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "ZZqpqoChBkw",
     "lastEndedAt": "2026-12-06T07:21:15.978Z",
@@ -620,6 +620,6 @@
       "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
     }
   ],
-  "archiveVerificationStatus": "ok",
-  "archiveError": null
+  "archiveVerificationStatus": "error",
+  "archiveError": "No se verificaron 7 candidato(s) de archivo; se preserva el feed previo. IDs: ABKvKPAS4vk, UEj5jhnV6Nc, yQe7UEFym34, k4GJ8YoKa90, bZVsdYYrYbM, c7DfqM133jk, 3GD2FCOZsVE"
 }
