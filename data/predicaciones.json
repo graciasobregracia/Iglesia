@@ -4,53 +4,52 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-12T17:21:44.970Z",
+  "updatedAt": "2026-12-13T06:55:49.015Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-12T17:21:44.970Z",
-    "lastSuccessfulCheck": "2026-12-12T17:21:44.970Z",
-    "lastAttemptAt": "2026-12-12T17:21:44.970Z",
+    "checkedAt": "2026-12-13T06:55:49.015Z",
+    "lastSuccessfulCheck": "2026-12-13T06:55:49.015Z",
+    "lastAttemptAt": "2026-12-13T06:55:49.015Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "ZZqpqoChBkw",
     "lastEndedAt": "2026-12-06T07:21:15.978Z",
     "lastError": null,
     "state": "NO_LIVE",
-    "featuredLiveTodayId": "B0QV2Kh-XjU"
+    "featuredLiveTodayId": "BWm14YXFuP4"
   },
   "activeLive": null,
   "upcomingLive": null,
   "featuredLiveToday": {
-    "id": "B0QV2Kh-XjU",
-    "title": "Servicio Evsngelista  | Yarumal",
-    "url": "https://www.youtube.com/watch?v=B0QV2Kh-XjU",
-    "thumbnail": "https://i.ytimg.com/vi/B0QV2Kh-XjU/maxresdefault.jpg",
-    "duration": "1:13:19",
+    "id": "BWm14YXFuP4",
+    "title": "Servicio Principal | Sábado 12 Diciembre del 2026.",
+    "url": "https://www.youtube.com/watch?v=BWm14YXFuP4",
+    "thumbnail": "https://i.ytimg.com/vi/BWm14YXFuP4/maxresdefault.jpg?v=6b1ddf10",
+    "duration": "1:52:19",
     "publishedText": null,
     "source": "youtube-data-api-uploads",
     "isUpcoming": false,
-    "scheduledStartTime": "2026-12-12T00:15:16Z",
+    "scheduledStartTime": "2026-12-12T23:57:20Z",
     "originalIndex": 0,
     "sources": [
       "youtube-streams-page",
-      "youtube-uploads-rss",
       "youtube-data-api-uploads"
     ],
     "listedOnStreamsPage": true,
-    "publishedAt": "2026-12-12T00:14:25Z",
+    "publishedAt": "2026-12-13T00:01:35Z",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
     "liveBroadcastContent": "none",
     "liveStreamingDetails": {
-      "actualStartTime": "2026-12-12T00:14:25Z",
-      "actualEndTime": "2026-12-12T01:27:53Z",
-      "scheduledStartTime": "2026-12-12T00:15:16Z"
+      "actualStartTime": "2026-12-13T00:01:35Z",
+      "actualEndTime": "2026-12-13T01:53:54Z",
+      "scheduledStartTime": "2026-12-12T23:57:20Z"
     },
-    "actualStartTime": "2026-12-12T00:14:25Z",
-    "actualEndTime": "2026-12-12T01:27:53Z",
-    "startedAt": "2026-12-12T00:14:25Z",
-    "endedAt": "2026-12-12T01:27:53Z",
+    "actualStartTime": "2026-12-13T00:01:35Z",
+    "actualEndTime": "2026-12-13T01:53:54Z",
+    "startedAt": "2026-12-13T00:01:35Z",
+    "endedAt": "2026-12-13T01:53:54Z",
     "type": "live",
     "typeLabel": "Directo",
     "typePriority": 1,
@@ -62,6 +61,43 @@
   },
   "items": [
     {
+      "id": "BWm14YXFuP4",
+      "title": "Servicio Principal | Sábado 12 Diciembre del 2026.",
+      "url": "https://www.youtube.com/watch?v=BWm14YXFuP4",
+      "thumbnail": "https://i.ytimg.com/vi/BWm14YXFuP4/maxresdefault.jpg?v=6b1ddf10",
+      "duration": "1:52:19",
+      "publishedText": null,
+      "source": "youtube-data-api-uploads",
+      "isUpcoming": false,
+      "scheduledStartTime": "2026-12-12T23:57:20Z",
+      "originalIndex": 0,
+      "sources": [
+        "youtube-streams-page",
+        "youtube-data-api-uploads"
+      ],
+      "listedOnStreamsPage": true,
+      "publishedAt": "2026-12-13T00:01:35Z",
+      "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
+      "liveBroadcastContent": "none",
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-13T00:01:35Z",
+        "actualEndTime": "2026-12-13T01:53:54Z",
+        "scheduledStartTime": "2026-12-12T23:57:20Z"
+      },
+      "actualStartTime": "2026-12-13T00:01:35Z",
+      "actualEndTime": "2026-12-13T01:53:54Z",
+      "startedAt": "2026-12-13T00:01:35Z",
+      "endedAt": "2026-12-13T01:53:54Z",
+      "type": "live",
+      "typeLabel": "Directo",
+      "typePriority": 1,
+      "isLiveBroadcast": true,
+      "isLiveNow": false,
+      "status": "archived",
+      "verificationSource": "youtube-data-api-videos-list",
+      "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
+    },
+    {
       "id": "B0QV2Kh-XjU",
       "title": "Servicio Evsngelista  | Yarumal",
       "url": "https://www.youtube.com/watch?v=B0QV2Kh-XjU",
@@ -71,10 +107,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-12T00:15:16Z",
-      "originalIndex": 0,
+      "originalIndex": 1,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -109,10 +144,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-10T00:02:22Z",
-      "originalIndex": 1,
+      "originalIndex": 2,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -147,10 +181,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-06T00:30:00Z",
-      "originalIndex": 4,
+      "originalIndex": 5,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -261,10 +294,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-03T00:00:00Z",
-      "originalIndex": 5,
+      "originalIndex": 6,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -299,10 +331,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-02T00:21:55Z",
-      "originalIndex": 6,
+      "originalIndex": 7,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -337,10 +368,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-29T00:00:00Z",
-      "originalIndex": 7,
+      "originalIndex": 8,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -375,10 +405,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-28T00:26:24Z",
-      "originalIndex": 8,
+      "originalIndex": 9,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -451,10 +480,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-26T00:00:00Z",
-      "originalIndex": 9,
+      "originalIndex": 10,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -489,10 +517,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-25T00:32:33Z",
-      "originalIndex": 10,
+      "originalIndex": 11,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -565,10 +592,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-24T00:00:37Z",
-      "originalIndex": 12,
+      "originalIndex": 13,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -584,44 +610,6 @@
       "actualEndTime": "2026-11-24T01:12:31Z",
       "startedAt": "2026-11-24T00:00:50Z",
       "endedAt": "2026-11-24T01:12:31Z",
-      "type": "live",
-      "typeLabel": "Directo",
-      "typePriority": 1,
-      "isLiveBroadcast": true,
-      "isLiveNow": false,
-      "status": "archived",
-      "verificationSource": "youtube-data-api-videos-list",
-      "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
-    },
-    {
-      "id": "YmlfdLS0lXg",
-      "title": "Servicio De Familias | Prédicas Cristianas",
-      "url": "https://www.youtube.com/watch?v=YmlfdLS0lXg",
-      "thumbnail": "https://i.ytimg.com/vi/YmlfdLS0lXg/maxresdefault.jpg",
-      "duration": "1:16:43",
-      "publishedText": null,
-      "source": "youtube-data-api-uploads",
-      "isUpcoming": false,
-      "scheduledStartTime": "2026-11-22T00:00:00Z",
-      "originalIndex": 13,
-      "sources": [
-        "youtube-streams-page",
-        "youtube-uploads-rss",
-        "youtube-data-api-uploads"
-      ],
-      "listedOnStreamsPage": true,
-      "publishedAt": "2026-11-21T23:58:53Z",
-      "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
-      "liveBroadcastContent": "none",
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-21T23:58:53Z",
-        "actualEndTime": "2026-11-22T01:55:19Z",
-        "scheduledStartTime": "2026-11-22T00:00:00Z"
-      },
-      "actualStartTime": "2026-11-21T23:58:53Z",
-      "actualEndTime": "2026-11-22T01:55:19Z",
-      "startedAt": "2026-11-21T23:58:53Z",
-      "endedAt": "2026-11-22T01:55:19Z",
       "type": "live",
       "typeLabel": "Directo",
       "typePriority": 1,
