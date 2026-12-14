@@ -4,15 +4,15 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-13T22:28:52.343Z",
+  "updatedAt": "2026-12-14T10:07:38.204Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-13T22:28:52.343Z",
-    "lastSuccessfulCheck": "2026-12-13T22:28:52.343Z",
-    "lastAttemptAt": "2026-12-13T22:28:52.343Z",
+    "checkedAt": "2026-12-14T10:07:38.204Z",
+    "lastSuccessfulCheck": "2026-12-14T10:07:38.204Z",
+    "lastAttemptAt": "2026-12-14T10:07:38.204Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "ZZqpqoChBkw",
     "lastEndedAt": "2026-12-06T07:21:15.978Z",
@@ -26,8 +26,8 @@
     "id": "BWm14YXFuP4",
     "title": "Servicio Principal | Sábado 12 Diciembre del 2026.",
     "url": "https://www.youtube.com/watch?v=BWm14YXFuP4",
-    "thumbnail": "https://i.ytimg.com/vi/BWm14YXFuP4/maxresdefault.jpg?v=6b1ddf10",
-    "duration": "1:52:19",
+    "thumbnail": "https://i.ytimg.com/vi/BWm14YXFuP4/maxresdefault.jpg",
+    "duration": "1:52:14",
     "publishedText": null,
     "source": "youtube-data-api-uploads",
     "isUpcoming": false,
@@ -35,6 +35,7 @@
     "originalIndex": 0,
     "sources": [
       "youtube-streams-page",
+      "youtube-uploads-rss",
       "youtube-data-api-uploads"
     ],
     "listedOnStreamsPage": true,
@@ -64,8 +65,8 @@
       "id": "BWm14YXFuP4",
       "title": "Servicio Principal | Sábado 12 Diciembre del 2026.",
       "url": "https://www.youtube.com/watch?v=BWm14YXFuP4",
-      "thumbnail": "https://i.ytimg.com/vi/BWm14YXFuP4/maxresdefault.jpg?v=6b1ddf10",
-      "duration": "1:52:19",
+      "thumbnail": "https://i.ytimg.com/vi/BWm14YXFuP4/maxresdefault.jpg",
+      "duration": "1:52:14",
       "publishedText": null,
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
@@ -73,6 +74,7 @@
       "originalIndex": 0,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -99,10 +101,10 @@
     },
     {
       "id": "B0QV2Kh-XjU",
-      "title": "Servicio Evsngelista  | Yarumal",
+      "title": "El Padre De La Fe | Prédicas Cristianas",
       "url": "https://www.youtube.com/watch?v=B0QV2Kh-XjU",
       "thumbnail": "https://i.ytimg.com/vi/B0QV2Kh-XjU/maxresdefault.jpg",
-      "duration": "1:13:19",
+      "duration": "49:26",
       "publishedText": null,
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
@@ -110,6 +112,7 @@
       "originalIndex": 1,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -147,6 +150,7 @@
       "originalIndex": 2,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -184,6 +188,7 @@
       "originalIndex": 5,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -297,6 +302,7 @@
       "originalIndex": 6,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -334,6 +340,7 @@
       "originalIndex": 7,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -371,6 +378,7 @@
       "originalIndex": 8,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -408,6 +416,7 @@
       "originalIndex": 9,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -483,6 +492,7 @@
       "originalIndex": 10,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -520,6 +530,7 @@
       "originalIndex": 11,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -595,6 +606,7 @@
       "originalIndex": 13,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -620,6 +632,6 @@
       "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
     }
   ],
-  "archiveVerificationStatus": "error",
-  "archiveError": "No se verificaron 7 candidato(s) de archivo; se preserva el feed previo. IDs: ABKvKPAS4vk, UEj5jhnV6Nc, yQe7UEFym34, k4GJ8YoKa90, bZVsdYYrYbM, c7DfqM133jk, 3GD2FCOZsVE"
+  "archiveVerificationStatus": "ok",
+  "archiveError": null
 }
