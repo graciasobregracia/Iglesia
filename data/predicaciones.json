@@ -4,15 +4,15 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-15T07:34:37.605Z",
+  "updatedAt": "2026-12-16T03:07:18.127Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-15T07:34:37.605Z",
-    "lastSuccessfulCheck": "2026-12-15T07:34:37.605Z",
-    "lastAttemptAt": "2026-12-15T07:34:37.605Z",
+    "checkedAt": "2026-12-16T03:07:18.127Z",
+    "lastSuccessfulCheck": "2026-12-16T03:07:18.127Z",
+    "lastAttemptAt": "2026-12-16T03:07:18.127Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "ZZqpqoChBkw",
     "lastEndedAt": "2026-12-06T07:21:15.978Z",
@@ -26,8 +26,8 @@
     "id": "FTzu_QIS0Lg",
     "title": "Servicio De Enseñanza | Yarumal",
     "url": "https://www.youtube.com/watch?v=FTzu_QIS0Lg",
-    "thumbnail": "https://i.ytimg.com/vi/FTzu_QIS0Lg/maxresdefault.jpg?v=6b2088b4",
-    "duration": "53:49",
+    "thumbnail": "https://i.ytimg.com/vi/FTzu_QIS0Lg/maxresdefault.jpg",
+    "duration": "53:39",
     "publishedText": null,
     "source": "youtube-data-api-uploads",
     "isUpcoming": false,
@@ -35,6 +35,7 @@
     "originalIndex": 0,
     "sources": [
       "youtube-streams-page",
+      "youtube-uploads-rss",
       "youtube-data-api-uploads"
     ],
     "listedOnStreamsPage": true,
@@ -64,8 +65,8 @@
       "id": "FTzu_QIS0Lg",
       "title": "Servicio De Enseñanza | Yarumal",
       "url": "https://www.youtube.com/watch?v=FTzu_QIS0Lg",
-      "thumbnail": "https://i.ytimg.com/vi/FTzu_QIS0Lg/maxresdefault.jpg?v=6b2088b4",
-      "duration": "53:49",
+      "thumbnail": "https://i.ytimg.com/vi/FTzu_QIS0Lg/maxresdefault.jpg",
+      "duration": "53:39",
       "publishedText": null,
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
@@ -73,6 +74,7 @@
       "originalIndex": 0,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -99,7 +101,7 @@
     },
     {
       "id": "BWm14YXFuP4",
-      "title": "Servicio Principal | Sábado 12 Diciembre del 2026.",
+      "title": "Sentimiento | Prédicas Cristianas",
       "url": "https://www.youtube.com/watch?v=BWm14YXFuP4",
       "thumbnail": "https://i.ytimg.com/vi/BWm14YXFuP4/maxresdefault.jpg",
       "duration": "1:09:03",
@@ -110,6 +112,7 @@
       "originalIndex": 1,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -147,6 +150,7 @@
       "originalIndex": 2,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -184,6 +188,7 @@
       "originalIndex": 3,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -221,6 +226,7 @@
       "originalIndex": 6,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -334,6 +340,7 @@
       "originalIndex": 7,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -371,6 +378,7 @@
       "originalIndex": 8,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -408,6 +416,7 @@
       "originalIndex": 9,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -445,6 +454,7 @@
       "originalIndex": 10,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -520,6 +530,7 @@
       "originalIndex": 11,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -557,6 +568,7 @@
       "originalIndex": 12,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
