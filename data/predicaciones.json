@@ -4,15 +4,15 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-22T09:46:42.982Z",
+  "updatedAt": "2026-12-22T17:16:11.264Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-22T09:46:42.982Z",
-    "lastSuccessfulCheck": "2026-12-22T09:46:42.982Z",
-    "lastAttemptAt": "2026-12-22T09:46:42.982Z",
+    "checkedAt": "2026-12-22T17:16:11.264Z",
+    "lastSuccessfulCheck": "2026-12-22T17:16:11.264Z",
+    "lastAttemptAt": "2026-12-22T17:16:11.264Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "ZZqpqoChBkw",
     "lastEndedAt": "2026-12-06T07:21:15.978Z",
@@ -24,7 +24,7 @@
   "upcomingLive": null,
   "featuredLiveToday": {
     "id": "g_4jjNOHKKM",
-    "title": "Servicio Principal | Prédicas Cristianas",
+    "title": "5 Consejos Para El 2027 | Prédicas Cristianas",
     "url": "https://www.youtube.com/watch?v=g_4jjNOHKKM",
     "thumbnail": "https://i.ytimg.com/vi/g_4jjNOHKKM/maxresdefault.jpg",
     "duration": "1:03:31",
@@ -63,7 +63,7 @@
   "items": [
     {
       "id": "g_4jjNOHKKM",
-      "title": "Servicio Principal | Prédicas Cristianas",
+      "title": "5 Consejos Para El 2027 | Prédicas Cristianas",
       "url": "https://www.youtube.com/watch?v=g_4jjNOHKKM",
       "thumbnail": "https://i.ytimg.com/vi/g_4jjNOHKKM/maxresdefault.jpg",
       "duration": "1:03:31",
