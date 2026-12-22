@@ -4,15 +4,15 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-21T21:54:52.600Z",
+  "updatedAt": "2026-12-22T02:56:46.290Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-21T21:54:52.600Z",
-    "lastSuccessfulCheck": "2026-12-21T21:54:52.600Z",
-    "lastAttemptAt": "2026-12-21T21:54:52.600Z",
+    "checkedAt": "2026-12-22T02:56:46.290Z",
+    "lastSuccessfulCheck": "2026-12-22T02:56:46.290Z",
+    "lastAttemptAt": "2026-12-22T02:56:46.290Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "ZZqpqoChBkw",
     "lastEndedAt": "2026-12-06T07:21:15.978Z",
@@ -24,7 +24,7 @@
   "upcomingLive": null,
   "featuredLiveToday": {
     "id": "g_4jjNOHKKM",
-    "title": "Servicio Principal | Sábado 19 Diciembre del 2026.",
+    "title": "Servicio Principal | Prédicas Cristianas",
     "url": "https://www.youtube.com/watch?v=g_4jjNOHKKM",
     "thumbnail": "https://i.ytimg.com/vi/g_4jjNOHKKM/maxresdefault.jpg",
     "duration": "1:03:31",
@@ -63,7 +63,7 @@
   "items": [
     {
       "id": "g_4jjNOHKKM",
-      "title": "Servicio Principal | Sábado 19 Diciembre del 2026.",
+      "title": "Servicio Principal | Prédicas Cristianas",
       "url": "https://www.youtube.com/watch?v=g_4jjNOHKKM",
       "thumbnail": "https://i.ytimg.com/vi/g_4jjNOHKKM/maxresdefault.jpg",
       "duration": "1:03:31",
@@ -101,7 +101,7 @@
     },
     {
       "id": "A-f-24DTH50",
-      "title": "Servicio de Enseñanza | Jueves 17 Diciembre del 2026.",
+      "title": "Ellos Y Yo | Prédicas Cristianas",
       "url": "https://www.youtube.com/watch?v=A-f-24DTH50",
       "thumbnail": "https://i.ytimg.com/vi/A-f-24DTH50/maxresdefault.jpg",
       "duration": "1:16:20",
@@ -139,7 +139,7 @@
     },
     {
       "id": "FTzu_QIS0Lg",
-      "title": "Servicio De Enseñanza | Yarumal",
+      "title": "Servicio De Enseñanza | Prédicas Cristianas",
       "url": "https://www.youtube.com/watch?v=FTzu_QIS0Lg",
       "thumbnail": "https://i.ytimg.com/vi/FTzu_QIS0Lg/maxresdefault.jpg",
       "duration": "53:39",
@@ -632,6 +632,6 @@
       "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
     }
   ],
-  "archiveVerificationStatus": "error",
-  "archiveError": "No se verificaron 6 candidato(s) de archivo; se preserva el feed previo. IDs: UEj5jhnV6Nc, ABKvKPAS4vk, yQe7UEFym34, k4GJ8YoKa90, bZVsdYYrYbM, c7DfqM133jk"
+  "archiveVerificationStatus": "ok",
+  "archiveError": null
 }
