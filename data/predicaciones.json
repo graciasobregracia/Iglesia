@@ -4,34 +4,32 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-23T21:07:37.931Z",
+  "updatedAt": "2026-12-24T01:23:03.688Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
-    "isLiveNow": false,
-    "activeLiveId": null,
+    "isLiveNow": true,
+    "activeLiveId": "-WuqvqdMYoA",
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-23T21:07:37.931Z",
-    "lastSuccessfulCheck": "2026-12-23T21:07:37.931Z",
-    "lastAttemptAt": "2026-12-23T21:07:37.931Z",
+    "checkedAt": "2026-12-24T01:23:03.688Z",
+    "lastSuccessfulCheck": "2026-12-24T01:23:03.688Z",
+    "lastAttemptAt": "2026-12-24T01:23:03.688Z",
     "verificationStatus": "ok",
-    "lastEndedLiveId": "ZZqpqoChBkw",
-    "lastEndedAt": "2026-12-06T07:21:15.978Z",
+    "lastEndedLiveId": null,
+    "lastEndedAt": null,
     "lastError": null,
-    "state": "NO_LIVE",
-    "featuredLiveTodayId": "g_4jjNOHKKM"
+    "state": "LIVE",
+    "featuredLiveTodayId": "-WuqvqdMYoA"
   },
-  "activeLive": null,
-  "upcomingLive": null,
-  "featuredLiveToday": {
-    "id": "g_4jjNOHKKM",
-    "title": "5 Consejos Para El 2027 | Prédicas Cristianas",
-    "url": "https://www.youtube.com/watch?v=g_4jjNOHKKM",
-    "thumbnail": "https://i.ytimg.com/vi/g_4jjNOHKKM/maxresdefault.jpg",
-    "duration": "1:03:31",
+  "activeLive": {
+    "id": "-WuqvqdMYoA",
+    "title": "Servicio Especial De Navidad",
+    "url": "https://www.youtube.com/watch?v=-WuqvqdMYoA",
+    "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg?v=6b2c5dfa",
+    "duration": null,
     "publishedText": null,
     "source": "youtube-data-api-uploads",
     "isUpcoming": false,
-    "scheduledStartTime": "2026-12-20T00:00:00Z",
+    "scheduledStartTime": "2026-12-23T23:50:39Z",
     "originalIndex": 0,
     "sources": [
       "youtube-streams-page",
@@ -39,26 +37,62 @@
       "youtube-data-api-uploads"
     ],
     "listedOnStreamsPage": true,
-    "publishedAt": "2026-12-19T23:59:10Z",
+    "publishedAt": "2026-12-23T23:55:49Z",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
-    "liveBroadcastContent": "none",
+    "liveBroadcastContent": "live",
     "liveStreamingDetails": {
-      "actualStartTime": "2026-12-19T23:59:10Z",
-      "actualEndTime": "2026-12-20T01:44:59Z",
-      "scheduledStartTime": "2026-12-20T00:00:00Z"
+      "actualStartTime": "2026-12-23T23:55:49Z",
+      "scheduledStartTime": "2026-12-23T23:50:39Z",
+      "concurrentViewers": "11",
+      "activeLiveChatId": "Cg0KCy1XdXF2cWRNWW9BKicKGFVDWDBrRUdUVkp0bGtySXhYazl0U0Y2QRILLVd1cXZxZE1Zb0E"
     },
-    "actualStartTime": "2026-12-19T23:59:10Z",
-    "actualEndTime": "2026-12-20T01:44:59Z",
-    "startedAt": "2026-12-19T23:59:10Z",
-    "endedAt": "2026-12-20T01:44:59Z",
+    "actualStartTime": "2026-12-23T23:55:49Z",
+    "actualEndTime": null,
     "type": "live",
-    "typeLabel": "Directo",
     "typePriority": 1,
+    "typeLabel": "🔴 EN VIVO AHORA",
     "isLiveBroadcast": true,
-    "isLiveNow": false,
-    "status": "archived",
+    "isLiveNow": true,
+    "status": "live",
     "verificationSource": "youtube-data-api-videos-list",
-    "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
+    "description": "Estamos transmitiendo nuestro servicio en este momento."
+  },
+  "featuredLiveToday": {
+    "id": "-WuqvqdMYoA",
+    "title": "Servicio Especial De Navidad",
+    "url": "https://www.youtube.com/watch?v=-WuqvqdMYoA",
+    "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg?v=6b2c5dfa",
+    "duration": null,
+    "publishedText": null,
+    "source": "youtube-data-api-uploads",
+    "isUpcoming": false,
+    "scheduledStartTime": "2026-12-23T23:50:39Z",
+    "originalIndex": 0,
+    "sources": [
+      "youtube-streams-page",
+      "youtube-uploads-rss",
+      "youtube-data-api-uploads"
+    ],
+    "listedOnStreamsPage": true,
+    "publishedAt": "2026-12-23T23:55:49Z",
+    "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
+    "liveBroadcastContent": "live",
+    "liveStreamingDetails": {
+      "actualStartTime": "2026-12-23T23:55:49Z",
+      "scheduledStartTime": "2026-12-23T23:50:39Z",
+      "concurrentViewers": "11",
+      "activeLiveChatId": "Cg0KCy1XdXF2cWRNWW9BKicKGFVDWDBrRUdUVkp0bGtySXhYazl0U0Y2QRILLVd1cXZxZE1Zb0E"
+    },
+    "actualStartTime": "2026-12-23T23:55:49Z",
+    "actualEndTime": null,
+    "type": "live",
+    "typePriority": 1,
+    "typeLabel": "🔴 EN VIVO AHORA",
+    "isLiveBroadcast": true,
+    "isLiveNow": true,
+    "status": "live",
+    "verificationSource": "youtube-data-api-videos-list",
+    "description": "Estamos transmitiendo nuestro servicio en este momento."
   },
   "items": [
     {
@@ -71,7 +105,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-20T00:00:00Z",
-      "originalIndex": 0,
+      "originalIndex": 1,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -109,7 +143,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-17T23:53:05Z",
-      "originalIndex": 1,
+      "originalIndex": 2,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -147,7 +181,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-15T00:25:28Z",
-      "originalIndex": 2,
+      "originalIndex": 3,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -185,7 +219,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-12T23:57:20Z",
-      "originalIndex": 3,
+      "originalIndex": 4,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -223,7 +257,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-12T00:15:16Z",
-      "originalIndex": 4,
+      "originalIndex": 5,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -261,7 +295,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-10T00:02:22Z",
-      "originalIndex": 5,
+      "originalIndex": 6,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -299,7 +333,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-06T00:30:00Z",
-      "originalIndex": 8,
+      "originalIndex": 9,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -413,7 +447,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-03T00:00:00Z",
-      "originalIndex": 9,
+      "originalIndex": 10,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -451,7 +485,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-02T00:21:55Z",
-      "originalIndex": 10,
+      "originalIndex": 11,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -489,7 +523,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-29T00:00:00Z",
-      "originalIndex": 11,
+      "originalIndex": 12,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -527,7 +561,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-28T00:26:24Z",
-      "originalIndex": 12,
+      "originalIndex": 13,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
@@ -603,7 +637,7 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-26T00:00:00Z",
-      "originalIndex": 13,
+      "originalIndex": 14,
       "sources": [
         "youtube-streams-page",
         "youtube-uploads-rss",
