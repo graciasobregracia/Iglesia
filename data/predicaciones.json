@@ -4,15 +4,15 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-24T15:02:51.510Z",
+  "updatedAt": "2026-12-24T20:33:20.084Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-24T15:02:51.510Z",
-    "lastSuccessfulCheck": "2026-12-24T15:02:51.510Z",
-    "lastAttemptAt": "2026-12-24T15:02:51.510Z",
+    "checkedAt": "2026-12-24T20:33:20.084Z",
+    "lastSuccessfulCheck": "2026-12-24T20:33:20.084Z",
+    "lastAttemptAt": "2026-12-24T20:33:20.084Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "-WuqvqdMYoA",
     "lastEndedAt": "2026-12-24T07:31:45.579Z",
@@ -26,8 +26,8 @@
     "id": "-WuqvqdMYoA",
     "title": "Servicio Especial De Navidad",
     "url": "https://www.youtube.com/watch?v=-WuqvqdMYoA",
-    "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg?v=6b2c5dfa",
-    "duration": "1:54:11",
+    "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg",
+    "duration": "1:54:06",
     "publishedText": null,
     "source": "youtube-data-api-uploads",
     "isUpcoming": false,
@@ -35,6 +35,7 @@
     "originalIndex": 0,
     "sources": [
       "youtube-streams-page",
+      "youtube-uploads-rss",
       "youtube-data-api-uploads"
     ],
     "listedOnStreamsPage": true,
@@ -56,15 +57,16 @@
     "isLiveBroadcast": true,
     "isLiveNow": false,
     "status": "archived",
-    "verificationSource": "youtube-data-api-videos-list"
+    "verificationSource": "youtube-data-api-videos-list",
+    "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
   },
   "items": [
     {
       "id": "-WuqvqdMYoA",
       "title": "Servicio Especial De Navidad",
       "url": "https://www.youtube.com/watch?v=-WuqvqdMYoA",
-      "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg?v=6b2c5dfa",
-      "duration": "1:54:11",
+      "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg",
+      "duration": "1:54:06",
       "publishedText": null,
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
@@ -72,6 +74,7 @@
       "originalIndex": 0,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -93,7 +96,8 @@
       "isLiveBroadcast": true,
       "isLiveNow": false,
       "status": "archived",
-      "verificationSource": "youtube-data-api-videos-list"
+      "verificationSource": "youtube-data-api-videos-list",
+      "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
     },
     {
       "id": "g_4jjNOHKKM",
@@ -108,6 +112,7 @@
       "originalIndex": 1,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -145,6 +150,7 @@
       "originalIndex": 2,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -182,6 +188,7 @@
       "originalIndex": 3,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -219,6 +226,7 @@
       "originalIndex": 4,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -256,6 +264,7 @@
       "originalIndex": 5,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -293,6 +302,7 @@
       "originalIndex": 6,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -330,6 +340,7 @@
       "originalIndex": 9,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -443,6 +454,7 @@
       "originalIndex": 10,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -480,6 +492,7 @@
       "originalIndex": 11,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -517,6 +530,7 @@
       "originalIndex": 12,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -554,6 +568,7 @@
       "originalIndex": 13,
       "sources": [
         "youtube-streams-page",
+        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -617,6 +632,6 @@
       "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
     }
   ],
-  "archiveVerificationStatus": "error",
-  "archiveError": "No se verificaron 6 candidato(s) de archivo; se preserva el feed previo. IDs: ABKvKPAS4vk, UEj5jhnV6Nc, yQe7UEFym34, k4GJ8YoKa90, bZVsdYYrYbM, c7DfqM133jk"
+  "archiveVerificationStatus": "ok",
+  "archiveError": null
 }
