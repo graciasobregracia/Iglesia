@@ -4,65 +4,30 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-24T01:23:03.688Z",
+  "updatedAt": "2026-12-24T07:31:45.579Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
-    "isLiveNow": true,
-    "activeLiveId": "-WuqvqdMYoA",
+    "isLiveNow": false,
+    "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-24T01:23:03.688Z",
-    "lastSuccessfulCheck": "2026-12-24T01:23:03.688Z",
-    "lastAttemptAt": "2026-12-24T01:23:03.688Z",
+    "checkedAt": "2026-12-24T07:31:45.579Z",
+    "lastSuccessfulCheck": "2026-12-24T07:31:45.579Z",
+    "lastAttemptAt": "2026-12-24T07:31:45.579Z",
     "verificationStatus": "ok",
-    "lastEndedLiveId": null,
-    "lastEndedAt": null,
+    "lastEndedLiveId": "-WuqvqdMYoA",
+    "lastEndedAt": "2026-12-24T07:31:45.579Z",
     "lastError": null,
-    "state": "LIVE",
+    "state": "NO_LIVE",
     "featuredLiveTodayId": "-WuqvqdMYoA"
   },
-  "activeLive": {
-    "id": "-WuqvqdMYoA",
-    "title": "Servicio Especial De Navidad",
-    "url": "https://www.youtube.com/watch?v=-WuqvqdMYoA",
-    "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg?v=6b2c5dfa",
-    "duration": null,
-    "publishedText": null,
-    "source": "youtube-data-api-uploads",
-    "isUpcoming": false,
-    "scheduledStartTime": "2026-12-23T23:50:39Z",
-    "originalIndex": 0,
-    "sources": [
-      "youtube-streams-page",
-      "youtube-uploads-rss",
-      "youtube-data-api-uploads"
-    ],
-    "listedOnStreamsPage": true,
-    "publishedAt": "2026-12-23T23:55:49Z",
-    "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
-    "liveBroadcastContent": "live",
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-23T23:55:49Z",
-      "scheduledStartTime": "2026-12-23T23:50:39Z",
-      "concurrentViewers": "11",
-      "activeLiveChatId": "Cg0KCy1XdXF2cWRNWW9BKicKGFVDWDBrRUdUVkp0bGtySXhYazl0U0Y2QRILLVd1cXZxZE1Zb0E"
-    },
-    "actualStartTime": "2026-12-23T23:55:49Z",
-    "actualEndTime": null,
-    "type": "live",
-    "typePriority": 1,
-    "typeLabel": "🔴 EN VIVO AHORA",
-    "isLiveBroadcast": true,
-    "isLiveNow": true,
-    "status": "live",
-    "verificationSource": "youtube-data-api-videos-list",
-    "description": "Estamos transmitiendo nuestro servicio en este momento."
-  },
+  "activeLive": null,
+  "upcomingLive": null,
   "featuredLiveToday": {
     "id": "-WuqvqdMYoA",
     "title": "Servicio Especial De Navidad",
     "url": "https://www.youtube.com/watch?v=-WuqvqdMYoA",
     "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg?v=6b2c5dfa",
-    "duration": null,
+    "duration": "1:54:11",
     "publishedText": null,
     "source": "youtube-data-api-uploads",
     "isUpcoming": false,
@@ -70,31 +35,66 @@
     "originalIndex": 0,
     "sources": [
       "youtube-streams-page",
-      "youtube-uploads-rss",
       "youtube-data-api-uploads"
     ],
     "listedOnStreamsPage": true,
     "publishedAt": "2026-12-23T23:55:49Z",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
-    "liveBroadcastContent": "live",
+    "liveBroadcastContent": "none",
     "liveStreamingDetails": {
       "actualStartTime": "2026-12-23T23:55:49Z",
-      "scheduledStartTime": "2026-12-23T23:50:39Z",
-      "concurrentViewers": "11",
-      "activeLiveChatId": "Cg0KCy1XdXF2cWRNWW9BKicKGFVDWDBrRUdUVkp0bGtySXhYazl0U0Y2QRILLVd1cXZxZE1Zb0E"
+      "actualEndTime": "2026-12-24T01:50:00Z",
+      "scheduledStartTime": "2026-12-23T23:50:39Z"
     },
     "actualStartTime": "2026-12-23T23:55:49Z",
-    "actualEndTime": null,
+    "actualEndTime": "2026-12-24T01:50:00Z",
+    "startedAt": "2026-12-23T23:55:49Z",
+    "endedAt": "2026-12-24T01:50:00Z",
     "type": "live",
+    "typeLabel": "Directo",
     "typePriority": 1,
-    "typeLabel": "🔴 EN VIVO AHORA",
     "isLiveBroadcast": true,
-    "isLiveNow": true,
-    "status": "live",
-    "verificationSource": "youtube-data-api-videos-list",
-    "description": "Estamos transmitiendo nuestro servicio en este momento."
+    "isLiveNow": false,
+    "status": "archived",
+    "verificationSource": "youtube-data-api-videos-list"
   },
   "items": [
+    {
+      "id": "-WuqvqdMYoA",
+      "title": "Servicio Especial De Navidad",
+      "url": "https://www.youtube.com/watch?v=-WuqvqdMYoA",
+      "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg?v=6b2c5dfa",
+      "duration": "1:54:11",
+      "publishedText": null,
+      "source": "youtube-data-api-uploads",
+      "isUpcoming": false,
+      "scheduledStartTime": "2026-12-23T23:50:39Z",
+      "originalIndex": 0,
+      "sources": [
+        "youtube-streams-page",
+        "youtube-data-api-uploads"
+      ],
+      "listedOnStreamsPage": true,
+      "publishedAt": "2026-12-23T23:55:49Z",
+      "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
+      "liveBroadcastContent": "none",
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-23T23:55:49Z",
+        "actualEndTime": "2026-12-24T01:50:00Z",
+        "scheduledStartTime": "2026-12-23T23:50:39Z"
+      },
+      "actualStartTime": "2026-12-23T23:55:49Z",
+      "actualEndTime": "2026-12-24T01:50:00Z",
+      "startedAt": "2026-12-23T23:55:49Z",
+      "endedAt": "2026-12-24T01:50:00Z",
+      "type": "live",
+      "typeLabel": "Directo",
+      "typePriority": 1,
+      "isLiveBroadcast": true,
+      "isLiveNow": false,
+      "status": "archived",
+      "verificationSource": "youtube-data-api-videos-list"
+    },
     {
       "id": "g_4jjNOHKKM",
       "title": "5 Consejos Para El 2027 | Prédicas Cristianas",
@@ -108,7 +108,6 @@
       "originalIndex": 1,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -146,7 +145,6 @@
       "originalIndex": 2,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -184,7 +182,6 @@
       "originalIndex": 3,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -222,7 +219,6 @@
       "originalIndex": 4,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -260,7 +256,6 @@
       "originalIndex": 5,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -298,7 +293,6 @@
       "originalIndex": 6,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -336,7 +330,6 @@
       "originalIndex": 9,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -450,7 +443,6 @@
       "originalIndex": 10,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -488,7 +480,6 @@
       "originalIndex": 11,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -526,7 +517,6 @@
       "originalIndex": 12,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -564,7 +554,6 @@
       "originalIndex": 13,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -618,44 +607,6 @@
       "actualEndTime": "2026-11-28T00:13:40Z",
       "startedAt": "2026-11-28T00:13:25Z",
       "endedAt": "2026-11-28T00:13:40Z",
-      "type": "live",
-      "typeLabel": "Directo",
-      "typePriority": 1,
-      "isLiveBroadcast": true,
-      "isLiveNow": false,
-      "status": "archived",
-      "verificationSource": "youtube-data-api-videos-list",
-      "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
-    },
-    {
-      "id": "FfjgHc0mLVY",
-      "title": "Mis Finanzas En Las Manos De Dios | Parte 1 | Prédicas Cristianas",
-      "url": "https://www.youtube.com/watch?v=FfjgHc0mLVY",
-      "thumbnail": "https://i.ytimg.com/vi/FfjgHc0mLVY/maxresdefault.jpg",
-      "duration": "53:45",
-      "publishedText": null,
-      "source": "youtube-data-api-uploads",
-      "isUpcoming": false,
-      "scheduledStartTime": "2026-11-26T00:00:00Z",
-      "originalIndex": 14,
-      "sources": [
-        "youtube-streams-page",
-        "youtube-uploads-rss",
-        "youtube-data-api-uploads"
-      ],
-      "listedOnStreamsPage": true,
-      "publishedAt": "2026-11-25T23:51:33Z",
-      "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
-      "liveBroadcastContent": "none",
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-25T23:51:33Z",
-        "actualEndTime": "2026-11-26T01:34:02Z",
-        "scheduledStartTime": "2026-11-26T00:00:00Z"
-      },
-      "actualStartTime": "2026-11-25T23:51:33Z",
-      "actualEndTime": "2026-11-26T01:34:02Z",
-      "startedAt": "2026-11-25T23:51:33Z",
-      "endedAt": "2026-11-26T01:34:02Z",
       "type": "live",
       "typeLabel": "Directo",
       "typePriority": 1,
