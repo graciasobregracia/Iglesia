@@ -4,53 +4,52 @@
     "url": "https://www.youtube.com/@icgraciasobregracia",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A"
   },
-  "updatedAt": "2026-12-30T22:52:16.179Z",
+  "updatedAt": "2026-12-31T03:10:28.811Z",
   "source": "youtube-data-api-uploads-and-live-pages",
   "status": {
     "isLiveNow": false,
     "activeLiveId": null,
     "upcomingLiveId": null,
-    "checkedAt": "2026-12-30T22:52:16.179Z",
-    "lastSuccessfulCheck": "2026-12-30T22:52:16.179Z",
-    "lastAttemptAt": "2026-12-30T22:52:16.179Z",
+    "checkedAt": "2026-12-31T03:10:28.811Z",
+    "lastSuccessfulCheck": "2026-12-31T03:10:28.811Z",
+    "lastAttemptAt": "2026-12-31T03:10:28.811Z",
     "verificationStatus": "ok",
     "lastEndedLiveId": "-WuqvqdMYoA",
     "lastEndedAt": "2026-12-24T07:31:45.579Z",
     "lastError": null,
     "state": "NO_LIVE",
-    "featuredLiveTodayId": "-WuqvqdMYoA"
+    "featuredLiveTodayId": "pUZiUuoJhfY"
   },
   "activeLive": null,
   "upcomingLive": null,
   "featuredLiveToday": {
-    "id": "-WuqvqdMYoA",
-    "title": "Servicio Especial De Navidad | Prédicas Cristianas",
-    "url": "https://www.youtube.com/watch?v=-WuqvqdMYoA",
-    "thumbnail": "https://i.ytimg.com/vi/-WuqvqdMYoA/maxresdefault.jpg",
-    "duration": "1:01:28",
+    "id": "pUZiUuoJhfY",
+    "title": "Servicio De  Accion De Gracias  | Miercoles  30 Diciembre del 2026.",
+    "url": "https://www.youtube.com/watch?v=pUZiUuoJhfY",
+    "thumbnail": "https://i.ytimg.com/vi/pUZiUuoJhfY/maxresdefault.jpg?v=6b359be9",
+    "duration": "1:37:00",
     "publishedText": null,
     "source": "youtube-data-api-uploads",
     "isUpcoming": false,
-    "scheduledStartTime": "2026-12-23T23:50:39Z",
-    "originalIndex": 1,
+    "scheduledStartTime": "2026-12-31T00:05:25Z",
+    "originalIndex": 0,
     "sources": [
       "youtube-streams-page",
-      "youtube-uploads-rss",
       "youtube-data-api-uploads"
     ],
     "listedOnStreamsPage": true,
-    "publishedAt": "2026-12-23T23:55:49Z",
+    "publishedAt": "2026-12-31T00:04:59Z",
     "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
     "liveBroadcastContent": "none",
     "liveStreamingDetails": {
-      "actualStartTime": "2026-12-23T23:55:49Z",
-      "actualEndTime": "2026-12-24T01:50:00Z",
-      "scheduledStartTime": "2026-12-23T23:50:39Z"
+      "actualStartTime": "2026-12-31T00:04:59Z",
+      "actualEndTime": "2026-12-31T01:41:59Z",
+      "scheduledStartTime": "2026-12-31T00:05:25Z"
     },
-    "actualStartTime": "2026-12-23T23:55:49Z",
-    "actualEndTime": "2026-12-24T01:50:00Z",
-    "startedAt": "2026-12-23T23:55:49Z",
-    "endedAt": "2026-12-24T01:50:00Z",
+    "actualStartTime": "2026-12-31T00:04:59Z",
+    "actualEndTime": "2026-12-31T01:41:59Z",
+    "startedAt": "2026-12-31T00:04:59Z",
+    "endedAt": "2026-12-31T01:41:59Z",
     "type": "live",
     "typeLabel": "Directo",
     "typePriority": 1,
@@ -62,6 +61,43 @@
   },
   "items": [
     {
+      "id": "pUZiUuoJhfY",
+      "title": "Servicio De  Accion De Gracias  | Miercoles  30 Diciembre del 2026.",
+      "url": "https://www.youtube.com/watch?v=pUZiUuoJhfY",
+      "thumbnail": "https://i.ytimg.com/vi/pUZiUuoJhfY/maxresdefault.jpg?v=6b359be9",
+      "duration": "1:37:00",
+      "publishedText": null,
+      "source": "youtube-data-api-uploads",
+      "isUpcoming": false,
+      "scheduledStartTime": "2026-12-31T00:05:25Z",
+      "originalIndex": 0,
+      "sources": [
+        "youtube-streams-page",
+        "youtube-data-api-uploads"
+      ],
+      "listedOnStreamsPage": true,
+      "publishedAt": "2026-12-31T00:04:59Z",
+      "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
+      "liveBroadcastContent": "none",
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-31T00:04:59Z",
+        "actualEndTime": "2026-12-31T01:41:59Z",
+        "scheduledStartTime": "2026-12-31T00:05:25Z"
+      },
+      "actualStartTime": "2026-12-31T00:04:59Z",
+      "actualEndTime": "2026-12-31T01:41:59Z",
+      "startedAt": "2026-12-31T00:04:59Z",
+      "endedAt": "2026-12-31T01:41:59Z",
+      "type": "live",
+      "typeLabel": "Directo",
+      "typePriority": 1,
+      "isLiveBroadcast": true,
+      "isLiveNow": false,
+      "status": "archived",
+      "verificationSource": "youtube-data-api-videos-list",
+      "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
+    },
+    {
       "id": "-WuqvqdMYoA",
       "title": "Servicio Especial De Navidad | Prédicas Cristianas",
       "url": "https://www.youtube.com/watch?v=-WuqvqdMYoA",
@@ -71,10 +107,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-23T23:50:39Z",
-      "originalIndex": 1,
+      "originalIndex": 2,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -109,10 +144,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-20T00:00:00Z",
-      "originalIndex": 2,
+      "originalIndex": 3,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -147,10 +181,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-17T23:53:05Z",
-      "originalIndex": 3,
+      "originalIndex": 4,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -185,10 +218,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-15T00:25:28Z",
-      "originalIndex": 4,
+      "originalIndex": 5,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -223,10 +255,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-12T23:57:20Z",
-      "originalIndex": 5,
+      "originalIndex": 6,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -261,10 +292,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-12T00:15:16Z",
-      "originalIndex": 6,
+      "originalIndex": 7,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -299,10 +329,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-10T00:02:22Z",
-      "originalIndex": 7,
+      "originalIndex": 8,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -337,10 +366,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-06T00:30:00Z",
-      "originalIndex": 10,
+      "originalIndex": 11,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -451,10 +479,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-03T00:00:00Z",
-      "originalIndex": 11,
+      "originalIndex": 12,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -489,10 +516,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-12-02T00:21:55Z",
-      "originalIndex": 12,
+      "originalIndex": 13,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -527,10 +553,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-29T00:00:00Z",
-      "originalIndex": 13,
+      "originalIndex": 14,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -565,10 +590,9 @@
       "source": "youtube-data-api-uploads",
       "isUpcoming": false,
       "scheduledStartTime": "2026-11-28T00:26:24Z",
-      "originalIndex": 14,
+      "originalIndex": 15,
       "sources": [
         "youtube-streams-page",
-        "youtube-uploads-rss",
         "youtube-data-api-uploads"
       ],
       "listedOnStreamsPage": true,
@@ -584,44 +608,6 @@
       "actualEndTime": "2026-11-28T01:22:50Z",
       "startedAt": "2026-11-28T00:25:57Z",
       "endedAt": "2026-11-28T01:22:50Z",
-      "type": "live",
-      "typeLabel": "Directo",
-      "typePriority": 1,
-      "isLiveBroadcast": true,
-      "isLiveNow": false,
-      "status": "archived",
-      "verificationSource": "youtube-data-api-videos-list",
-      "description": "Transmision en vivo archivada del canal oficial de la Iglesia Cristiana Gracia Sobre Gracia."
-    },
-    {
-      "id": "WYJnF4wyqhM",
-      "title": "Servicio Evangelista Yarumal | Viernes 27 de Noviembre del 2026.",
-      "url": "https://www.youtube.com/watch?v=WYJnF4wyqhM",
-      "thumbnail": "https://i.ytimg.com/vi/WYJnF4wyqhM/maxresdefault.jpg",
-      "duration": "00:02",
-      "publishedText": null,
-      "source": "youtube-data-api-uploads",
-      "isUpcoming": false,
-      "scheduledStartTime": "2026-11-28T00:11:07Z",
-      "originalIndex": 1,
-      "sources": [
-        "youtube-streams-page",
-        "youtube-uploads-rss",
-        "youtube-data-api-uploads"
-      ],
-      "listedOnStreamsPage": true,
-      "publishedAt": "2026-11-28T00:13:25Z",
-      "channelId": "UCX0kEGTVJtlkrIxXk9tSF6A",
-      "liveBroadcastContent": "none",
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-28T00:13:25Z",
-        "actualEndTime": "2026-11-28T00:13:40Z",
-        "scheduledStartTime": "2026-11-28T00:11:07Z"
-      },
-      "actualStartTime": "2026-11-28T00:13:25Z",
-      "actualEndTime": "2026-11-28T00:13:40Z",
-      "startedAt": "2026-11-28T00:13:25Z",
-      "endedAt": "2026-11-28T00:13:40Z",
       "type": "live",
       "typeLabel": "Directo",
       "typePriority": 1,
